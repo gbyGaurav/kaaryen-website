@@ -7,9 +7,10 @@ import { SERVICES } from "@/data/services";
 
 export function ServicesPage() {
   usePageMeta({
-    title: "Services — Kaaryen",
+    title: "Services | Kaaryen AI Automation, Websites & Custom Software",
     description:
-      "Seven practical service areas from Kaaryen: chatbots and AI agents, RAG applications, workflow automation, business websites, custom AI tools, API/MCP integrations, and digitization.",
+      "Explore Kaaryen AI Automation services by Gaurav Deore: AI chatbots, RAG applications, workflow automation, business websites, custom AI tools, and MCP integrations.",
+    path: "/services",
   });
 
   return (

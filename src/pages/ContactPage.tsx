@@ -5,9 +5,10 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 
 export function ContactPage() {
   usePageMeta({
-    title: "Contact — Kaaryen",
+    title: "Contact Kaaryen | Discuss AI Automation or Web Projects",
     description:
-      "Get in touch with Kaaryen in Nashik, Maharashtra, India to discuss a website, automation workflow, or custom AI tool.",
+      "Contact Kaaryen and founder Gaurav Bharat Deore in Nashik, Maharashtra, India to discuss AI automation, business websites, or custom software projects.",
+    path: "/contact",
   });
 
   return (

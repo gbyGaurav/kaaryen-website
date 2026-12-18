@@ -6,9 +6,10 @@ import { ABOUT_COPY, COMPANY_INFO } from "@/data/company";
 
 export function AboutPage() {
   usePageMeta({
-    title: "About — Kaaryen",
+    title: "About Kaaryen & Founder Gaurav Bharat Deore | Nashik, India",
     description:
-      "Learn about Kaaryen, an independent digital and technology startup in Nashik, Maharashtra, founded by Gaurav Bharat Deore.",
+      "Learn about Kaaryen, an AI automation and digital solutions startup in Nashik, Maharashtra, India, and its founder Gaurav Bharat Deore.",
+    path: "/about",
   });
 
   const { founder } = COMPANY_INFO;

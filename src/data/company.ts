@@ -19,7 +19,7 @@ export const COMPANY_INFO = {
     "Kaaryen is an independent digital and technology startup building business websites, web applications, AI-powered solutions and workflow automation systems.",
   introLead: "Technology is useful when it makes something easier, faster or better.",
   introBody:
-    "At Kaaryen, we work with businesses to build digital solutions around their actual needs — from websites and custom software to AI applications and automation.",
+    "Kaaryen is an AI automation and digital solutions startup in Nashik, Maharashtra, India, founded by Gaurav Bharat Deore. We work with businesses to build practical solutions around their actual needs — from websites and custom software to AI applications and automation.",
   location: "Nashik, Maharashtra, India",
   founder: {
     name: "Gaurav Bharat Deore",

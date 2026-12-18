@@ -8,9 +8,10 @@ import { cn } from "@/lib/cn";
 
 export function ProjectsPage() {
   usePageMeta({
-    title: "Work — Kaaryen",
+    title: "Projects | Kaaryen & Gaurav Deore — Client Work & AI Prototypes",
     description:
-      "Selected client work, AI engineering prototypes, and research frameworks built by Kaaryen.",
+      "Selected work by Kaaryen and Gaurav Bharat Deore, including Deore Tractor & Agricultural Services, OrderLens, SYNTERA, and Compliance Readiness MCP.",
+    path: "/projects",
   });
 
   const [selectedCategory, setSelectedCategory] = useState<ProjectCategory>("All");

@@ -82,7 +82,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-ink-muted sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {year} {COMPANY_INFO.name}. All rights reserved.</p>
-          <p>{COMPANY_INFO.founder.name} &bull; {COMPANY_INFO.location}</p>
+          <p>Founded by {COMPANY_INFO.founder.name} &bull; {COMPANY_INFO.location}</p>
         </div>
       </div>
     </footer>

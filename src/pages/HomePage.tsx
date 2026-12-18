@@ -16,9 +16,10 @@ const OTHER_PROJECTS = PROJECTS.slice(1);
 
 export function HomePage() {
   usePageMeta({
-    title: "Kaaryen — Good technology should make work simpler.",
+    title: "Kaaryen | AI Automation & Digital Solutions by Gaurav Deore",
     description:
-      "Kaaryen is an independent digital and technology startup in Nashik, India building business websites, web applications, AI tools, and workflow automation systems.",
+      "Kaaryen is an AI automation and digital solutions startup in Nashik, Maharashtra, India, founded by Gaurav Bharat Deore. Websites, custom software, RAG apps, and workflow automation.",
+    path: "/",
   });
 
   return (
