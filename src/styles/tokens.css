@@ -1,0 +1,12 @@
+:root {
+  --bg-main: #fafaf8;
+  --bg-secondary: #f1f3f5;
+  --bg-white: #ffffff;
+  --ink-primary: #171a21;
+  --ink-secondary: #475467;
+  --ink-muted: #667085;
+  --brand-blue: #2457d6;
+  --brand-blue-hover: #1947b8;
+  --brand-blue-soft: #eaf0ff;
+  --border-hairline: #e4e7ec;
+}
